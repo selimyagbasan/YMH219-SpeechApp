@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Büyük dil modelleri depoya yüklenmez
+models/*
+!models/BENIOKU.txt
